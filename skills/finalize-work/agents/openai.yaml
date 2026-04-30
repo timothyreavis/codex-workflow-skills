@@ -1,0 +1,4 @@
+interface:
+  display_name: "Finalize Work"
+  short_description: "Verify, document, and prepare finished work"
+  default_prompt: "Use $finalize-work to verify the finished work and prepare it for handoff."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Execute Slices"
+  short_description: "Implement approved plans one slice at a time"
+  default_prompt: "Use $execute-slices to implement the approved plan one slice at a time."

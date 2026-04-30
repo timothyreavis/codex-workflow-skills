@@ -1,0 +1,4 @@
+interface:
+  display_name: "Planning Workshop"
+  short_description: "Plan substantial work before coding"
+  default_prompt: "Use $planning-workshop to plan this feature thoroughly before implementation."
